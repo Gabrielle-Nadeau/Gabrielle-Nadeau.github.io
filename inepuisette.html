@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A vie de Cherche</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/icongn-02.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://use.typekit.net/rdn8luq.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+
+</head>
+<body class="project grid">
+    <header class="header">
+        <h1 class="header-title">GABRIELLE NADEAU</h1>
+        <nav class="header-nav">
+            <a href="index.html"> PROJETS</a>
+            <a href="apropos.html">À PROPOS</a>
+        </nav>
+    </header>
+    <br>
+    <h2 class="sous titre">A vie de Cherche</h2>
+    <br>
+    <div class="container">
+        <div class="sticky">
+        <h3> Mission :</h3>
+            <p>Concevoir en équipe un jeu de cartes qui met en action les 28 mailles de l’Inépuisette à cherche, œuvre de recherche-création de Myriam Suchet (directrice d’un Centre d’études à Sorbonne Nouvelle – Paris 3).</p>
+            <br>
+        <h3>Réalisation :</h3>
+                <p>Le jeu de cartes active les verbes d’action des mailles à travers des protocoles que nous avons inventés. Il teste l’idée que ces protocoles de « cherche » peuvent fonctionner dans n’importe quel lieu, et décloisonner la recherche au‑delà des murs de l’Université. Son but est de montrer que la cherche est accessible à tous.
+                </p>
+                <br>
+                <p>Chaque verbe reprend les pictogrammes et les couleurs réalisés par la graphiste Marine Ruault pour faire le lien avec l’inépuisette à cherche. Le jeu a été mis à l’épreuve auprès du public au musée de la Chasse et de la Nature de Paris. Lors de la présentation, un livret invitait chaque visiteur à créer sa propre maille, une 29e. La cherche du visiteur pouvait ainsi nourrir à son tour celle de Myriam Suchet, en devenant une maille supplémentaire.
+                </p>
+                
+
+        <!-- Autres paragraphes... -->
+        </div>
+        <div class="item2">
+        <img src="images/cartes-a-vie-de-cherche.png">
+        <img src="images/flayer-carte-perso.png">
+        <img src="images/affiche-cercle.png">
+        </div>
+    </div>
+    <div>
+        <a href="consolo.html" class="arrow left-arrow">❮</a>
+        <a href="night.html" class="arrow right-arrow">❯</a>
+        </div>
+
+    <div class="cursor"></div>
+<div class="trail"></div>
+<div class="trail"></div>
+<div class="trail"></div>
+<div class="trail"></div>
+<div class="trail"></div>
+
+<script>
+const cursor = document.querySelector('.cursor');
+const trails = document.querySelectorAll('.trail');
+
+document.addEventListener('mousemove', (e) => {
+    const x = e.clientX;
+    const y = e.clientY;
+
+    // Curseur principal
+    cursor.style.transform = `translate(${x}px, ${y}px)`;
+
+    // Traînée progressive
+    trails.forEach((t, i) => {
+        setTimeout(() => {
+            t.style.transform = `translate(${x}px, ${y}px)`;
+        }, i * 40); // délai progressif = effet de mouvement
+    });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les mémoires d’une cuisine</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/icongn-02.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://use.typekit.net/rdn8luq.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+
+</head>
+<body class="project grid">
+    <header class="header">
+        <h1 class="header-title">GABRIELLE NADEAU</h1>
+        <nav class="header-nav">
+            <a href="index.html"> PROJETS</a>
+            <a href="inepuisette.html">À PROPOS</a>
+        </nav>
+    </header>
+    <br>
+    <h2 class="sous titre">Les mémoires d’une cuisine</h2>
+    <br>
+    <div class="container">
+        <div class="sticky">
+        <h3> Mission :</h3>
+            <p>Concevoir en équipe un dispositif de médiation qui extrait un concept clé autour de la pièce de théâtre Cònsolo de Daniele De Michele, qui raconte l’histoire intime et politique de la cuisine, à travers la mémoire des grands-mères.</p>
+            <br>
+        <h3>Réalisation :</h3>
+                <p>Nous avons choisi de rendre visible la mémoire de la cuisine, comme espace d'échange et d'évolution entre les générations. Pour la représenter, nous avons repris les carreaux de faïence des cuisines traditionnelles, qui en deviennent l'élément emblématique.
+
+Dans son récit, Daniel raconte que sa Nona parlait peu lorsqu'elle lui montrait une recette, mais beaucoup par ses gestes. Les motifs reprennent donc des empreintes d'ustensiles de cuisine, et la superposition d'un motif d'une autre couleur figure la transmission : l'empreinte d'une nouvelle génération sur la mémoire des échanges passés.
+
+Les carreaux suivent aussi trois périodes de la vie de la Nona : l'échange florissant, avec des motifs floraux ; le silence mécanique, après le décès de ses filles, avec des motifs rigides et sans superposition de couleur ; puis le renouveau, avec l'arrivée des petits-enfants et de petites fleurs.</p>
+                <br>
+                <p> Une édition accompagne la fresque : elle révèle les empreintes d'ustensiles et détaille les trois périodes de la vie de la Nona et les motifs créés pour chacune, pour permettre au visiteur de comprendre l'œuvre sans médiateur.</p>
+                <br>
+                <p>Nous avons présenté ce projet auprès du public au théâtre 71 à Malakoff.</p>
+
+        <!-- Autres paragraphes... -->
+        </div>
+        <div class="item2">
+        <img src="images/fresque.png">
+        <img src="images/motif-fleur.jpg">
+        <img src="images/motif-geometrique.jpg">
+        <img src="images/motif-jeune-pousse.jpg">
+        <img src="images/cover_consolo.png">
+        <img src="images/motifs-edition.jpg">
+        <img src="images/interieur-consolo-edition.jpg">
+        <img src="images/edition-emprintes.jpg">
+        </div>
+    </div>
+    <div>
+        <a href="minimal.html" class="arrow left-arrow">❮</a>
+        <a href="inepuisette.html" class="arrow right-arrow">❯</a>
+        </div>
+
+    <div class="cursor"></div>
+<div class="trail"></div>
+<div class="trail"></div>
+<div class="trail"></div>
+<div class="trail"></div>
+<div class="trail"></div>
+
+<script>
+const cursor = document.querySelector('.cursor');
+const trails = document.querySelectorAll('.trail');
+
+document.addEventListener('mousemove', (e) => {
+    const x = e.clientX;
+    const y = e.clientY;
+
+    // Curseur principal
+    cursor.style.transform = `translate(${x}px, ${y}px)`;
+
+    // Traînée progressive
+    trails.forEach((t, i) => {
+        setTimeout(() => {
+            t.style.transform = `translate(${x}px, ${y}px)`;
+        }, i * 40); // délai progressif = effet de mouvement
+    });
+});
+</script>
+</body>
+</html>

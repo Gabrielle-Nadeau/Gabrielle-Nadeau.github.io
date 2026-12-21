@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diorama Sous le Toit</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/icongn-02.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://use.typekit.net/rdn8luq.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+
+</head>
+<body class="project grid">
+    <header class="header">
+        <h1 class="header-title">GABRIELLE NADEAU</h1>
+        <nav class="header-nav">
+            <a href="index.html"> PROJETS</a>
+            <a href="apropos.html">À PROPOS</a>
+        </nav>
+    </header>
+    <br>
+    <h2 class="sous-titre">Diorama Sous le Toit</h2>
+    <br>
+    <div class="container">
+        <div class="sticky">
+            <h3> Problématique :</h3>
+                <p>Concevoir un diorama sur logiciel 3D qui restitue l’atmosphère d’un lieu habité, en donnant à chaque pièce une ambiance qui lui est propre.</p>
+                <br>
+            <h3> Mémoire :</h3>
+                <p>Le diorama met en scène une maison sur deux niveaux : une chambre à l’étage, un salon et une véranda au rez‑de‑chaussée. La lumière est le fil conducteur du projet, car c’est elle qui donne à chaque pièce son identité et son caractère chaleureux. Chaque espace possède sa propre palette : 
+                </p>
+                <br>
+                <p>La chambre associe des tons roses et verts pour une ambiance intime et cocooning. Le salon, à la fois moderne et accueillant, joue sur un bleu et beige évoquant le bord de mer. Une porte vitrée y laisse entrer une lumière généreuse. La véranda baigne dans des teintes vertes et une végétation abondante, pour créer un coin lecture lumineux et apaisant</p>
+                
+        </div>
+        <div class="item2">
+        <img src="images/diorama-maison-gabrielle.png" alt="Affiche 1">
+        <img src="images/diorama-chambre.png" alt="Affiche 2">
+        <img src="images/diorama-salon-2.png" alt="Affiche 3">
+        <img src="images/diorama-veranda.png" alt="Affiche 4">
+
+        </div>
+    </div>
+    <div>
+    <a href="objets.html" class="arrow left-arrow">❮</a>
+    <a href="edition-augmente.html" class="arrow right-arrow">❯</a>
+    </div>
+
+<div class="cursor"></div>
+<div class="trail"></div>
+<div class="trail"></div>
+<div class="trail"></div>
+<div class="trail"></div>
+<div class="trail"></div>
+
+<script>
+const cursor = document.querySelector('.cursor');
+const trails = document.querySelectorAll('.trail');
+
+document.addEventListener('mousemove', (e) => {
+    const x = e.clientX;
+    const y = e.clientY;
+
+    // Curseur principal
+    cursor.style.transform = `translate(${x}px, ${y}px)`;
+
+    // Traînée progressive
+    trails.forEach((t, i) => {
+        setTimeout(() => {
+            t.style.transform = `translate(${x}px, ${y}px)`;
+        }, i * 40); // délai progressif = effet de mouvement
+    });
+});
+</script>
+</body>
+</html>

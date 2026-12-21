@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les sueurs froides d’une sieste interrompue</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/icongn-02.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://use.typekit.net/rdn8luq.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+
+</head>
+<body class="project grid">
+    <header class="header">
+        <h1 class="header-title">GABRIELLE NADEAU</h1>
+        <nav class="header-nav">
+            <a href="index.html"> PROJETS</a>
+            <a href="apropos.html">À PROPOS</a>
+        </nav>
+    </header>
+    <br>
+    <h2 class="sous titre">Les sueurs froides d’une sieste interrompue</h2>
+    <br>
+    <div class="container">
+        <div class="sticky">
+            <h3> Mission :</h3>
+            <p> Réaliser en équipe une édition, inspirée des textes surréalistes. Elle traite d’un instant très court entre le rêve et le réveil, où tout s’arrête et où le réel disparaît. L’édition sera exposée au MAC VAL, en écho à une prestation sur le thème du temps arrêté.</p>
+            <br>
+        <h3>Réalisation :</h3>
+                <p> L’instant arrêté est cette transition de quelques secondes où le cerveau émerge d’un cauchemar : le rêve n’a pas encore disparu, le réel n’est pas encore installé, et le personnage flotte d’un monde à l’autre.
+                    Notre poème le traduit par la juxtaposition de contraires et par un récit sans début ni chute, qui s’ouvre et se ferme sur le réveil, comme une bulle où le temps s’interrompt.
+                </p>
+                <br>
+                <p>L’édition reprend ce principe dans sa forme. Le texte du réel est imprimé en noir sur la page blanche, tandis que les passages du cauchemar sont imprimés sur des bandes de calque qui se superposent à la page et brouillent le réel.
+                Des images jaunes, sur les pages blanches, évoquent le soleil du réveil, et des images bleues, sur les calques, rappellent le naufrage de manière sensible et figuratif, devenant plus présent sur les pages où le cauchemar prend le dessus sur le réel.
+                </p>
+                <br>
+                <p>La réalité augmentée, développée sur Unity, prolonge le principe des calques de l’édition : le cauchemar qui se superpose au réel pour interférer avec lui. Les calques semblent s’échapper des pages pour envahir le réel que perçoit le visiteur, et l’entraînent peu à peu, de page en page, dans le cauchemar.
+                </p>
+
+        <!-- Autres paragraphes... -->
+        </div>
+        <div class="item2">
+        <img src="images/couverture.png">
+        <img src="images/zoom texte.png">
+        <img src="images/calques-ouvert.png">
+        <img src="images/zoom calque.png">
+        <img src="images/calque-enfer.png">
+        <img src="images/etandu.png">
+        <img src="images/cartel.png">
+        <img src="images/double-page-un.png">
+        <img src="images/double-page-trois.png">
+        <img src="images/double-page-cinque.png">
+        <video src="images/video-realite-virtuelle.mp4" controls width="700"></video>
+        </div>
+    </div>
+    <div>
+        <a href="diorama.html" class="arrow left-arrow">❮</a>
+        <a href="recyclerie.html" class="arrow right-arrow">❯</a>
+        </div>
+
+    <div class="cursor"></div>
+<div class="trail"></div>
+<div class="trail"></div>
+<div class="trail"></div>
+<div class="trail"></div>
+<div class="trail"></div>
+
+<script>
+const cursor = document.querySelector('.cursor');
+const trails = document.querySelectorAll('.trail');
+
+document.addEventListener('mousemove', (e) => {
+    const x = e.clientX;
+    const y = e.clientY;
+
+    // Curseur principal
+    cursor.style.transform = `translate(${x}px, ${y}px)`;
+
+    // Traînée progressive
+    trails.forEach((t, i) => {
+        setTimeout(() => {
+            t.style.transform = `translate(${x}px, ${y}px)`;
+        }, i * 40); // délai progressif = effet de mouvement
+    });
+});
+</script>
+</body>
+</html>
